@@ -1,6 +1,6 @@
 # Fleet Cost and Efficiency Analysis
 
-Excel dashboard for analyzing fleet operational expenses.
+Interactive Microsoft Excel dashboard analyzing fleet fuel, maintenance, and facility expenses across regional branches to identify cost overruns and savings opportunities.
 
 ## Business Question
 Where is the fleet budget being spent the most (fuel, maintenance, facilities), and what measures should management take to reduce expenses?
